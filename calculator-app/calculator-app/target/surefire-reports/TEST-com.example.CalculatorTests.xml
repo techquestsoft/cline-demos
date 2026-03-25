@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.CalculatorTests" time="0.021" tests="3" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.CalculatorTests" time="0.026" tests="4" errors="0" skipped="0" failures="1">
   <properties>
     <property name="gopherProxySet" value="false"/>
     <property name="awt.toolkit" value="sun.lwawt.macosx.LWCToolkit"/>
@@ -16,7 +16,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-11.jdk/Contents/Home/lib"/>
-    <property name="sun.java.command" value="/Users/ryekkulu/Library/CloudStorage/OneDrive-OracleCorporation/Raj_Mac/Tech/Cline-Training/calculator-app/calculator-app/target/surefire/surefirebooter-20260324181950083_3.jar /Users/ryekkulu/Library/CloudStorage/OneDrive-OracleCorporation/Raj_Mac/Tech/Cline-Training/calculator-app/calculator-app/target/surefire 2026-03-24T18-19-50_026-jvmRun1 surefire-20260324181950083_1tmp surefire_0-20260324181950083_2tmp"/>
+    <property name="sun.java.command" value="/Users/ryekkulu/Library/CloudStorage/OneDrive-OracleCorporation/Raj_Mac/Tech/Cline-Training/calculator-app/calculator-app/target/surefire/surefirebooter-20260325101106424_3.jar /Users/ryekkulu/Library/CloudStorage/OneDrive-OracleCorporation/Raj_Mac/Tech/Cline-Training/calculator-app/calculator-app/target/surefire 2026-03-25T10-11-06_376-jvmRun1 surefire-20260325101106424_1tmp surefire_0-20260325101106424_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/Users/ryekkulu/Library/CloudStorage/OneDrive-OracleCorporation/Raj_Mac/Tech/Cline-Training/calculator-app/calculator-app/target/test-classes:/Users/ryekkulu/Library/CloudStorage/OneDrive-OracleCorporation/Raj_Mac/Tech/Cline-Training/calculator-app/calculator-app/target/classes:/Users/ryekkulu/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.0/junit-jupiter-5.10.0.jar:/Users/ryekkulu/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/Users/ryekkulu/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/ryekkulu/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/Users/ryekkulu/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/ryekkulu/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/Users/ryekkulu/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/Users/ryekkulu/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:/Users/ryekkulu/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/ryekkulu/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -32,7 +32,7 @@
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.awt.graphicsenv" value="sun.awt.CGraphicsEnvironment"/>
-    <property name="surefire.real.class.path" value="/Users/ryekkulu/Library/CloudStorage/OneDrive-OracleCorporation/Raj_Mac/Tech/Cline-Training/calculator-app/calculator-app/target/surefire/surefirebooter-20260324181950083_3.jar"/>
+    <property name="surefire.real.class.path" value="/Users/ryekkulu/Library/CloudStorage/OneDrive-OracleCorporation/Raj_Mac/Tech/Cline-Training/calculator-app/calculator-app/target/surefire/surefirebooter-20260325101106424_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="11.0.26+7-LTS-187"/>
     <property name="user.name" value="ryekkulu"/>
@@ -59,7 +59,24 @@
     <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
     <property name="java.class.version" value="55.0"/>
   </properties>
-  <testcase name="testAdd" classname="com.example.CalculatorTests" time="0.009"/>
-  <testcase name="testSubtract" classname="com.example.CalculatorTests" time="0.0"/>
+  <testcase name="testDivideByZero" classname="com.example.CalculatorTests" time="0.013">
+    <failure message="Unexpected exception type thrown, expected: &lt;java.lang.IllegalArgumentException&gt; but was: &lt;java.lang.NullPointerException&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Unexpected exception type thrown, expected: <java.lang.IllegalArgumentException> but was: <java.lang.NullPointerException>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:67)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at com.example.CalculatorTests.testDivideByZero(CalculatorTests.java:28)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+Caused by: java.lang.NullPointerException
+	at com.example.Calculator.divide(Calculator.java:18)
+	at com.example.CalculatorTests.lambda$testDivideByZero$0(CalculatorTests.java:29)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	... 6 more
+]]></failure>
+  </testcase>
+  <testcase name="testAdd" classname="com.example.CalculatorTests" time="0.001"/>
+  <testcase name="testSubtract" classname="com.example.CalculatorTests" time="0.001"/>
   <testcase name="testMultiply" classname="com.example.CalculatorTests" time="0.001"/>
 </testsuite>
